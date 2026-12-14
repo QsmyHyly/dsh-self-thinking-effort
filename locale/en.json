@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking effort",
+    "description": "Gives the agent a set_thinking_effort tool to change its own thinking effort for later steps in a conversation, covering standard effort levels, turning thinking completely off, and automatically recovering when a provider rejects a request for missing thinking blocks."
+  }
+}

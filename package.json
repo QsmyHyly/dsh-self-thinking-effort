@@ -1,0 +1,39 @@
+{
+  "name": "dsh-self-thinking-effort",
+  "version": "1.2.2",
+  "type": "module",
+  "description": "Adds the set_thinking_effort tool so the agent can change its own thinking effort for later steps, with automatic recovery from missing-thinking 400 errors.",
+  "icon": "icon.png",
+  "license": "MIT",
+  "author": "QsmyHyly (https://github.com/QsmyHyly)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QsmyHyly/dsh-self-thinking-effort.git"
+  },
+  "homepage": "https://github.com/QsmyHyly/dsh-self-thinking-effort#readme",
+  "bugs": {
+    "url": "https://github.com/QsmyHyly/dsh-self-thinking-effort/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.png",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

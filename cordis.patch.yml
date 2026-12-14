@@ -1,0 +1,6 @@
+- insert:
+    - id: thinking-effort
+      name: 'dsh-self-thinking-effort'
+      config:
+        proactiveWake: true
+        autoRecover: true
